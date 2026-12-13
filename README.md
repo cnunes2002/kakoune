@@ -124,3 +124,4 @@ The legacy Windows console swallows some Ctrl combinations. Run `kak` inside Win
 Kakoune is developed by the Kakoune project and distributed under the Unlicense. Windows is a trademark of Microsoft Corporation. This page is an independent landing page and is not affiliated with or endorsed by the Kakoune maintainers.
 
 <!-- m:5a0705851d -->
+
